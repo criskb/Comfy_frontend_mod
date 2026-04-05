@@ -1,0 +1,70 @@
+from .nodes import (
+    MKRFunkyNode,
+    MKRHorizontalVolumeSliderNode,
+    MKRImagePreviewNode,
+    MKRLandscapeVolumeKnobNode,
+    MKRLoadImageNode,
+    MKROmniNode,
+    MKROrbitNode,
+    MKRPrismNode,
+    MKRPulseNode,
+    MKRRealtimeImageFXNode,
+    MKRScopeNode,
+    MKRSawCurveNode,
+    MKRSineCurveNode,
+    MKRToggleNode,
+    MKRTriangleCurveNode,
+    MKRVolumeKnobNode,
+    MKRVolumeSliderNode,
+    MKRXYPadNode,
+)
+
+NODE_CLASS_MAPPINGS = {
+    "MKRFunkyNode": MKRFunkyNode,
+    "MKRHorizontalVolumeSliderNode": MKRHorizontalVolumeSliderNode,
+    "MKRImagePreviewNode": MKRImagePreviewNode,
+    "MKRLandscapeVolumeKnobNode": MKRLandscapeVolumeKnobNode,
+    "MKRLoadImageNode": MKRLoadImageNode,
+    "MKROmniNode": MKROmniNode,
+    "MKROrbitNode": MKROrbitNode,
+    "MKRPrismNode": MKRPrismNode,
+    "MKRPulseNode": MKRPulseNode,
+    "MKRRealtimeImageFXNode": MKRRealtimeImageFXNode,
+    "MKRScopeNode": MKRScopeNode,
+    "MKRSawCurveNode": MKRSawCurveNode,
+    "MKRSineCurveNode": MKRSineCurveNode,
+    "MKRToggleNode": MKRToggleNode,
+    "MKRTriangleCurveNode": MKRTriangleCurveNode,
+    "MKRVolumeKnobNode": MKRVolumeKnobNode,
+    "MKRVolumeSliderNode": MKRVolumeSliderNode,
+    "MKRXYPadNode": MKRXYPadNode,
+}
+
+NODE_DISPLAY_NAME_MAPPINGS = {
+    "MKRFunkyNode": "MKR Funky Node",
+    "MKRHorizontalVolumeSliderNode": "MKR Horizontal Volume Slider Node",
+    "MKRImagePreviewNode": "MKR Image Preview Node",
+    "MKRLandscapeVolumeKnobNode": "MKR Landscape Volume Knob Node",
+    "MKRLoadImageNode": "MKR Load Image Node",
+    "MKROmniNode": "MKR Omni Node",
+    "MKROrbitNode": "MKR Orbit Node",
+    "MKRPrismNode": "MKR Prism Node",
+    "MKRPulseNode": "MKR Pulse Node",
+    "MKRRealtimeImageFXNode": "MKR Realtime Image FX Node",
+    "MKRScopeNode": "MKR Scope Node",
+    "MKRSawCurveNode": "MKR Saw Curve Node",
+    "MKRSineCurveNode": "MKR Sine Curve Node",
+    "MKRToggleNode": "MKR Toggle Node",
+    "MKRTriangleCurveNode": "MKR Triangle Curve Node",
+    "MKRVolumeKnobNode": "MKR Volume Knob Node",
+    "MKRVolumeSliderNode": "MKR Volume Slider Node",
+    "MKRXYPadNode": "MKR XY Pad Node",
+}
+
+WEB_DIRECTORY = "./js"
+
+__all__ = [
+    "NODE_CLASS_MAPPINGS",
+    "NODE_DISPLAY_NAME_MAPPINGS",
+    "WEB_DIRECTORY",
+]

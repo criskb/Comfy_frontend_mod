@@ -1,0 +1,300 @@
+.mkr-node {
+  position: relative;
+  width: 190px;
+  height: 280px;
+  pointer-events: auto;
+}
+
+.mkr-node__card {
+  position: absolute;
+  inset: 14px 10px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(108, 241, 220, 0.34);
+  background:
+    radial-gradient(circle at 18% 0%, color-mix(in srgb, var(--mkr-accent, #fff6a9) 18%, transparent), transparent 34%),
+    radial-gradient(circle at 82% 100%, color-mix(in srgb, var(--mkr-accent, #6df1dc) 12%, transparent), transparent 36%),
+    linear-gradient(155deg, color-mix(in srgb, var(--mkr-shell, #081019) 74%, white) 0%, color-mix(in srgb, var(--mkr-shell, #111c29) 82%, black) 54%, color-mix(in srgb, var(--mkr-shell, #05090f) 92%, black) 100%);
+  box-shadow:
+    0 16px 30px rgba(0, 0, 0, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 0 0 1px rgba(8, 16, 26, 0.9);
+}
+
+.mkr-node__card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 16px 16px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.9), transparent 95%);
+  opacity: 0.22;
+  pointer-events: none;
+}
+
+.mkr-node__badge,
+.mkr-node__route,
+.mkr-node__title,
+.mkr-node__caption {
+  position: absolute;
+  z-index: 1;
+}
+
+.mkr-node__badge {
+  top: 12px;
+  left: 14px;
+  padding: 5px 8px 4px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--mkr-shell, #11161d) 76%, black);
+  color: color-mix(in srgb, var(--mkr-accent, #f0f6bb) 88%, white);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.mkr-node__route {
+  top: 15px;
+  right: 14px;
+  color: color-mix(in srgb, var(--mkr-accent, rgba(111, 241, 223, 0.82)) 82%, white);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+}
+
+.mkr-node__route::before {
+  content: "NODE/01";
+}
+
+.mkr-node__title {
+  left: 14px;
+  right: 14px;
+  top: 44px;
+  color: #f4f7ff;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.mkr-node__caption {
+  left: 14px;
+  right: 14px;
+  top: 78px;
+  color: rgba(206, 218, 232, 0.78);
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.mkr-node__toggle {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 16px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #081019;
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--mkr-accent, #fff9c2) 82%, white), color-mix(in srgb, var(--mkr-accent, #bcffeb) 78%, black 22%)),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.16), transparent);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    0 10px 20px rgba(7, 14, 24, 0.3);
+  transition:
+    transform 120ms ease,
+    box-shadow 120ms ease,
+    opacity 120ms ease,
+    background 120ms ease;
+}
+
+.mkr-node__toggle:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.42),
+    0 14px 24px rgba(7, 14, 24, 0.34);
+}
+
+.mkr-node__toggle:disabled {
+  cursor: default;
+  opacity: 0.78;
+}
+
+.mkr-node__toggle-state,
+.mkr-node__toggle-hint {
+  display: inline-block;
+}
+
+.mkr-node__toggle-state {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.mkr-node__toggle-hint {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.mkr-node__socket {
+  position: absolute;
+  left: 14px;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  border: 2px solid color-mix(in srgb, var(--mkr-accent, rgba(255, 245, 180, 0.88)) 88%, white);
+  background:
+    radial-gradient(circle at 35% 35%, rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.12) 34%, rgba(7, 14, 24, 0.96) 72%);
+  box-shadow:
+    0 0 0 3px color-mix(in srgb, var(--mkr-accent, rgba(89, 216, 198, 0.16)) 18%, transparent),
+    0 0 18px color-mix(in srgb, var(--mkr-accent, rgba(120, 255, 232, 0.2)) 24%, transparent);
+  transform: none;
+}
+
+.mkr-node__socket--input {
+  top: 18px;
+}
+
+.mkr-node__socket--output {
+  bottom: 18px;
+}
+
+.mkr-node[data-state="off"] .mkr-node__toggle {
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--mkr-shell, rgba(142, 162, 186, 0.86)) 82%, white), color-mix(in srgb, var(--mkr-shell, rgba(97, 113, 133, 0.86)) 88%, black)),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.1), transparent);
+  color: #f8fbff;
+}
+
+.mkr-node[data-linked="true"] .mkr-node__route::before {
+  content: "NODE/IN";
+}
+
+.mkr-node[data-linked="true"] .mkr-node__socket--input {
+  box-shadow:
+    0 0 0 3px rgba(255, 184, 92, 0.18),
+    0 0 18px rgba(255, 184, 92, 0.24);
+}
+
+html .lg-node.mkr-node-host,
+html.tl-vue-node-theme-active .lg-node.mkr-node-host {
+  width: var(--mkr-node-width, 190px) !important;
+  min-width: var(--mkr-node-width, 190px) !important;
+  max-width: var(--mkr-node-width, 190px) !important;
+  height: var(--mkr-node-height, 280px) !important;
+  min-height: var(--mkr-node-height, 280px) !important;
+  max-height: var(--mkr-node-height, 280px) !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  overflow: visible !important;
+}
+
+html .lg-node.mkr-node-host::before,
+html .lg-node.mkr-node-host::after,
+html.tl-vue-node-theme-active .lg-node.mkr-node-host::before,
+html.tl-vue-node-theme-active .lg-node.mkr-node-host::after {
+  display: none !important;
+}
+
+html .lg-node.mkr-node-host .lg-node-header,
+html.tl-vue-node-theme-active .lg-node.mkr-node-host .lg-node-header {
+  display: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  opacity: 0 !important;
+}
+
+html .lg-node.mkr-node-host > [data-testid^="node-body-"],
+html.tl-vue-node-theme-active .lg-node.mkr-node-host > [data-testid^="node-body-"] {
+  width: var(--mkr-node-width, 190px) !important;
+  min-width: var(--mkr-node-width, 190px) !important;
+  max-width: var(--mkr-node-width, 190px) !important;
+  height: var(--mkr-node-height, 280px) !important;
+  min-height: var(--mkr-node-height, 280px) !important;
+  max-height: var(--mkr-node-height, 280px) !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: visible !important;
+  display: block !important;
+  position: relative !important;
+}
+
+html .lg-node.mkr-node-host .lg-slot--input,
+html .lg-node.mkr-node-host .lg-slot--output,
+html.tl-vue-node-theme-active .lg-node.mkr-node-host .lg-slot--input,
+html.tl-vue-node-theme-active .lg-node.mkr-node-host .lg-slot--output {
+  position: absolute !important;
+  width: 0 !important;
+  min-width: 0 !important;
+  max-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: transparent !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+  overflow: visible !important;
+  z-index: 4 !important;
+}
+
+html .lg-node.mkr-node-host .lg-slot--input,
+html.tl-vue-node-theme-active .lg-node.mkr-node-host .lg-slot--input {
+  left: calc(var(--mkr-node-input-x, 41px) - 5px) !important;
+  top: var(--mkr-node-input-y, 22px) !important;
+  right: auto !important;
+  bottom: auto !important;
+}
+
+html .lg-node.mkr-node-host .lg-slot--output,
+html.tl-vue-node-theme-active .lg-node.mkr-node-host .lg-slot--output {
+  left: calc(var(--mkr-node-output-x, 41px) - 5px) !important;
+  top: var(--mkr-node-output-y, 256px) !important;
+  right: auto !important;
+  bottom: auto !important;
+}
+
+html .lg-node.mkr-node-host .lg-slot--input > :not(.slot-dot),
+html .lg-node.mkr-node-host .lg-slot--output > :not(.slot-dot),
+html.tl-vue-node-theme-active .lg-node.mkr-node-host .lg-slot--input > :not(.slot-dot),
+html.tl-vue-node-theme-active .lg-node.mkr-node-host .lg-slot--output > :not(.slot-dot) {
+  display: none !important;
+}
+
+html .lg-node.mkr-node-host [data-testid*="node-input"],
+html .lg-node.mkr-node-host [data-testid*="node-output"],
+html.tl-vue-node-theme-active .lg-node.mkr-node-host [data-testid*="node-input"],
+html.tl-vue-node-theme-active .lg-node.mkr-node-host [data-testid*="node-output"] {
+  color: transparent !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+  text-shadow: none !important;
+}
+
+html .lg-node.mkr-node-host .slot-dot,
+html.tl-vue-node-theme-active .lg-node.mkr-node-host .slot-dot {
+  width: 10px !important;
+  height: 10px !important;
+  min-width: 10px !important;
+  min-height: 10px !important;
+  margin: 0 !important;
+  border-radius: 999px !important;
+}
