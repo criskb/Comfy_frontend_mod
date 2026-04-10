@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-ROOT_DIR="/Users/crisbjorndal/ComfyUI/custom_nodes/mkrshift_shell"
+ROOT_DIR="/Users/crisbjorndal/ComfyUI/custom_nodes/Comfy_frontend_mod"
 APP_BUNDLE="/Applications/ComfyUI.app"
 BACKEND_SCRIPT="$ROOT_DIR/tools/run_patched_frontend_backend.sh"
 PORT="${1:-8000}"
